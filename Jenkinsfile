@@ -18,10 +18,10 @@ pipeline {
 
     environment {
         SONARQUBE_SERVER = 'sonarqube-server'
-        NEXUS_URL = 'http://<172.31.14.124>:8081'
+        NEXUS_URL = 'http://172.31.14.124:8081'
         NEXUS_REPO = 'maven-snapshort'
         ARTIFACT_NAME = 'myapp'
-        TOMCAT_HOST = '<TOMCAT_IP>'
+        TOMCAT_HOST = '172.31.8.183'
     }
 
     stages {
